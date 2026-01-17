@@ -1,0 +1,6 @@
+<h4>Are you sure you want to delete book {{data.name}} by {{data.author}}</h4>
+<form method="POST">
+    {% csrf_token %}
+    <input type="submit" value="Yes">
+    <a href="{% url 'book' %}" >No</a>
+</form>

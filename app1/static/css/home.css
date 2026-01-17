@@ -1,0 +1,56 @@
+/* Page base */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Content area */
+main, .content {
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* Links as menu */
+a {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 16px;
+    width: 200px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+/* Hover effect */
+a:hover {
+    background: #333;
+    color: white;
+    transform: translateX(4px);
+}
+
+/* Special links */
+a[href*="book"] {
+    border-color: #16a34a;
+    color: #16a34a;
+}
+
+a[href*="book"]:hover {
+    background: #16a34a;
+    color: white;
+}
+
+a[href*="login"] {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+a[href*="reg"] {
+    border-color: #9333ea;
+    color: #9333ea;
+}
